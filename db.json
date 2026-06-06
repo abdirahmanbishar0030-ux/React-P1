@@ -1,0 +1,143 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "phone": "0702801530",
+      "location": "Garissa",
+      "bio": "i am the user of this project"
+    },
+    {
+      "id": 2,
+      "name": "Abdirahman",
+      "email": "abdirahman2@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2024-01-20T14:45:00Z",
+      "phone": "078945637",
+      "location": "Garissa",
+      "bio": "im a frontend developer."
+    },
+    {
+      "name": "Zakaria",
+      "email": "zakaria@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-04-28T09:09:49.537Z",
+      "id": 3
+    },
+    {
+      "name": "Abdirahman",
+      "email": "abdirahmanbishar@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-05-05T07:27:28.587Z",
+      "id": 4
+    },
+    {
+      "name": "abdirahman bishar",
+      "email": "abdirahman@example.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-05-11T05:01:51.721Z",
+      "id": 5
+    },
+    {
+      "name": "abdullahi",
+      "email": "abdul@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-05-11T06:51:51.952Z",
+      "id": 6
+    },
+    {
+      "name": "naji",
+      "email": "naji@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-05-11T06:53:21.335Z",
+      "id": 7
+    },
+    {
+      "name": "suleiman",
+      "email": "sule@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-05-11T07:18:53.846Z",
+      "id": 8,
+      "phone": "0702801530",
+      "location": "Garissa",
+      "bio": "computer teacher"
+    },
+    {
+      "name": "abdi ",
+      "email": "abdi@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-06-06T09:07:55.666Z",
+      "id": 9,
+      "phone": "0702801530",
+      "location": "Garissa",
+      "bio": "i am software developer"
+    },
+    {
+      "name": "Abdirahman",
+      "email": "abdirahman@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-06-06T09:12:59.541Z",
+      "id": 10,
+      "phone": "0987656765",
+      "location": "Garissa",
+      "bio": "i am  Graphic Designer"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "senderId": 2,
+      "senderName": "Abdirahman",
+      "senderEmail": "abdirahman2@gmail.com",
+      "receiverId": 1,
+      "receiverName": "Admin User",
+      "subject": "Need help with my account",
+      "message": "Hello Admin, I'm having trouble logging into my account. Can you please help?",
+      "status": "replied",
+      "createdAt": "2026-04-28T10:00:00Z",
+      "reply": "ok",
+      "updatedAt": "2026-04-28T09:33:12.535Z"
+    },
+    {
+      "senderId": 2,
+      "senderName": "Abdirahman",
+      "senderEmail": "abdirahman2@gmail.com",
+      "receiverId": 1,
+      "receiverName": "Admin User",
+      "subject": "mmjj",
+      "message": "lyfeiuteoyteoygoywaroyigoiygoiha.",
+      "status": "replied",
+      "createdAt": "2026-04-28T09:32:08.364Z",
+      "reply": "Noo!",
+      "id": 2,
+      "updatedAt": "2026-04-28T09:33:30.456Z"
+    },
+    {
+      "senderId": 9,
+      "senderName": "abdi kadir",
+      "senderEmail": "abdi@gmail.com",
+      "receiverId": 1,
+      "receiverName": "Admin User",
+      "subject": "computer science",
+      "message": "how are you",
+      "status": "replied",
+      "createdAt": "2026-06-06T09:08:54.460Z",
+      "reply": "i am fine thank you",
+      "id": 3,
+      "updatedAt": "2026-06-06T09:32:59.055Z"
+    }
+  ]
+}
