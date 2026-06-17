@@ -94,6 +94,22 @@
       "phone": "0987656765",
       "location": "Garissa",
       "bio": "i am  Graphic Designer"
+    },
+    {
+      "name": "abdize",
+      "email": "abdize@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-06-06T14:32:15.418Z",
+      "id": 11
+    },
+    {
+      "name": "Zakariya",
+      "email": "zakariya@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-06-07T03:30:54.113Z",
+      "id": 12
     }
   ],
   "messages": [
@@ -138,6 +154,33 @@
       "reply": "i am fine thank you",
       "id": 3,
       "updatedAt": "2026-06-06T09:32:59.055Z"
+    },
+    {
+      "senderId": 12,
+      "senderName": "Zakariya",
+      "senderEmail": "zakariya@gmail.com",
+      "receiverId": 1,
+      "receiverName": "Admin User",
+      "subject": "computer science",
+      "message": "hi\n",
+      "status": "replied",
+      "createdAt": "2026-06-07T03:31:36.010Z",
+      "reply": "h2 bro how are you",
+      "id": 4,
+      "updatedAt": "2026-06-07T03:32:46.538Z"
+    },
+    {
+      "senderId": 5,
+      "senderName": "abdirahman bishar",
+      "senderEmail": "abdirahman@example.com",
+      "receiverId": 1,
+      "receiverName": "Admin User",
+      "subject": "hi abdi",
+      "message": "hiiiiii\n",
+      "status": "unread",
+      "createdAt": "2026-06-08T06:53:35.439Z",
+      "reply": null,
+      "id": 5
     }
   ]
 }
